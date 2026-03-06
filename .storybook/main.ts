@@ -8,10 +8,10 @@ const config: StorybookConfig = {
     options: {},
   },
   viteFinal: async (config) => {
-    // config.optimizeDeps = {
-    //   ...config.optimizeDeps,
-    //   entries: ["src/**/*.stories.@(js|jsx|ts|tsx)"],
-    // };
+    config.optimizeDeps = {
+      ...config.optimizeDeps,
+      entries: ["src/**/*.stories.@(js|jsx|ts|tsx)"],
+    };
     return config;
   },
 };
